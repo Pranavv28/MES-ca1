@@ -1,8 +1,7 @@
 ORG 0000H
 
     MOV A, #05H     ; Load digit '5' (0000 0101)
-    
-    ; Logic: Move '5' to the upper nibble (tens place)
+
     SWAP A          ; A becomes 50H (0101 0000)
     
     ; Logic: Combine with digit '9'
@@ -23,4 +22,5 @@ ORG 0000H
 
 STOP:
     SJMP STOP
+
 END
