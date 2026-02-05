@@ -1,0 +1,11 @@
+ORG 0000H
+
+MOV A, #02H
+MOV B, #09H
+MUL AB
+MOV B, A
+
+MOV A, #24H
+ADD A, #24H
+
+END
